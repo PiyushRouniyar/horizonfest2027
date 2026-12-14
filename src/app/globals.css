@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+:root {
+  --snow-white: #F8FBFF;
+  --ice-blue: #DCEEFF;
+  --frost-blue: #A8D3F5;
+  --deep-navy: #102C50;
+  --abyss-navy: #050C17;
+  --storm-navy: #081424;
+  --arena-slate: #0D1F37;
+  --slate-mist: #9BB4CE;
+  --slate-blue: #526D8A;
+  --soft-silver: #1C3554;
+  --crimson-red: #C4242A;
+  --amber-gold: #E89B25;
+}
+
+@theme inline {
+  --color-snow: var(--snow-white);
+  --color-ice: var(--ice-blue);
+  --color-frost: var(--frost-blue);
+  --color-navy: var(--deep-navy);
+  --color-abyss: var(--abyss-navy);
+  --color-storm: var(--storm-navy);
+  --color-arena: var(--arena-slate);
+  --color-mist: var(--slate-mist);
+  --color-slate-blue: var(--slate-blue);
+  --color-silver: var(--soft-silver);
+  --color-crimson: var(--crimson-red);
+  --color-amber: var(--amber-gold);
+  --font-display: var(--font-outfit);
+  --font-sans: var(--font-jakarta);
+  --font-mono: var(--font-jetbrains);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--abyss-navy);
+  color: var(--snow-white);
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  overscroll-behavior-x: none;
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--abyss-navy);
+  color: var(--snow-white);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  overscroll-behavior-x: none;
+  touch-action: pan-y pinch-zoom;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: var(--crimson-red);
+  color: var(--snow-white);
+}
+
+/* Dark winter hex/circuit blueprint grid inspired by official poster */
+.bg-horizon-grid {
+  background-image:
+    linear-gradient(to right, rgba(168, 211, 245, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(168, 211, 245, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Subtle tactical radar dot matrix for dark esports sections */
+.bg-horizon-dots {
+  background-image: radial-gradient(rgba(168, 211, 245, 0.14) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Gloomy atmospheric storm radial glow */
+.bg-storm-vignette {
+  background: radial-gradient(
+    ellipse 85% 60% at 50% 0%,
+    rgba(16, 44, 80, 0.45) 0%,
+    rgba(8, 20, 36, 0.85) 55%,
+    rgba(5, 12, 23, 1) 100%
+  );
+}
